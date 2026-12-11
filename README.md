@@ -4,9 +4,16 @@
 
 Self-taught, Linux-based, and building with Claude every day. I bring the idea and the stubbornness, Claude brings the speed, and between us things get shipped that one person probably shouldn't be able to ship alone.
 
-### On the bench right now
+**Open to work as an AI builder or AI engineer.** What I can do is in the repos below.
 
-- **GridLock**: my main project. A system optimizer, security hardener and VPN manager in one, being rebuilt from scratch in pure Rust for Linux and Windows, AMD and NVIDIA. It runs with admin rights, so it's built to be safe by design: no kernel drivers, every change can be rolled back, a watchdog undoes anything that stops the system from booting, and if it can't prove something is safe, it won't touch it.
+### What you can use today
+
+- **[PlayVice](https://github.com/HighImArtist/PlayVice)**: one launcher for LarpCity and Leila on Windows and Linux. Pick a card, press Play, and it builds the layer from source on your PC, keeps every version apart and updates itself. Rust and egui. [Download the latest release](https://github.com/HighImArtist/PlayVice/releases/latest).
+- **[GridLock](https://github.com/HighImArtist/GridLock)**: a system optimizer, security hardener and VPN manager in one, being rebuilt from scratch in pure Rust for Linux and Windows, AMD and NVIDIA. It runs with admin rights, so it's built to be safe by design: no kernel drivers, every change can be rolled back, a watchdog undoes anything that stops the system from booting, and if it can't prove something is safe, it won't touch it.
+- **[gtune](https://github.com/HighImArtist/gtune)**: a G HUB-style control panel for Logitech G mice and headsets on Linux.
+
+### On the bench
+
 - **Linux performance**: pulling apart Wine, Proton, vkd3d-proton, shader caches and the 7.x kernel to close the frame-time gap with Windows.
 - **A voice assistant of my own**: voice, Discord and Telegram bots, MCP servers, a phone bridge, and its own firewall.
 - **Agent tooling**: a local-first setup where a small team of AI agents works out of SQLite and an Obsidian vault, with a live HUD to watch what they're doing.
@@ -19,4 +26,4 @@ Learning offense to build better defense: web security, bug bounty recon, HTB bo
 
 Rust · TypeScript · Python · React / Next.js · Tauri · Supabase · MCP · local models on my own box
 
-<sub>Most of what I build stays private. Not all of it will.</sub>
+<sub>Found a bug or have an idea? Open an issue on the repo. A star helps other people find it.</sub>
