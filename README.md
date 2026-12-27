@@ -8,9 +8,18 @@ Self-taught, Linux-based, and building with Claude every day. I bring the idea a
 
 ### What you can use today
 
-- **[PlayVice](https://github.com/HighImArtist/PlayVice)**: one launcher for LarpCity and Leila on Windows and Linux. Pick a card, press Play, and it builds the layer from source on your PC, keeps every version apart and updates itself. Rust and egui. [Download the latest release](https://github.com/HighImArtist/PlayVice/releases/latest).
-- **[GridLock](https://github.com/HighImArtist/GridLock)**: a system optimizer, security hardener and VPN manager in one, being rebuilt from scratch in pure Rust for Linux and Windows, AMD and NVIDIA. It runs with admin rights, so it's built to be safe by design: no kernel drivers, every change can be rolled back, a watchdog undoes anything that stops the system from booting, and if it can't prove something is safe, it won't touch it.
-- **[gtune](https://github.com/HighImArtist/gtune)**: a G HUB-style control panel for Logitech G mice and headsets on Linux.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/HighImArtist/PlayVice"><img src="https://raw.githubusercontent.com/HighImArtist/PlayVice/main/docs/play.png" alt="PlayVice"></a><br><b><a href="https://github.com/HighImArtist/PlayVice">PlayVice</a></b><br>One launcher for LarpCity and Leila on Windows and Linux. Pick a card, press Play: it builds the layer from source on your PC, keeps every version apart and updates itself. <a href="https://github.com/HighImArtist/PlayVice/releases/latest">Download</a></td>
+<td width="50%" valign="top"><a href="https://github.com/HighImArtist/GridLock"><img src="https://raw.githubusercontent.com/HighImArtist/GridLock/main/docs/dashboard.png" alt="GridLock"></a><br><b><a href="https://github.com/HighImArtist/GridLock">GridLock</a></b><br>System optimizer, security hardener and VPN manager for Linux and Windows. No kernel drivers, every change can be undone, and what it can't prove safe it won't touch. <a href="https://github.com/HighImArtist/GridLock#install">Install</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/HighImArtist/disk-cleaner"><img src="https://raw.githubusercontent.com/HighImArtist/disk-cleaner/main/docs/safe.png" alt="Disk Cleaner"></a><br><b><a href="https://github.com/HighImArtist/disk-cleaner">Disk Cleaner</a></b><br>Shows what fills a drive as rings and moves what you tick to the trash. It only calls something safe after checking that a program makes it again. Linux, Windows and macOS.</td>
+<td width="50%" valign="top"><a href="https://github.com/HighImArtist/gtune"><img src="https://raw.githubusercontent.com/HighImArtist/gtune/main/docs/assignments.png" alt="GTune"></a><br><b><a href="https://github.com/HighImArtist/gtune">GTune</a></b><br>A G HUB-style control panel for Logitech G mice and headsets on Linux: buttons, DPI, lighting, macros, equalizer and microphone.</td>
+</tr>
+</table>
+
+The first three are written in Rust, GTune in Python.
 
 ### On the bench
 
