@@ -12,6 +12,17 @@ Self-taught, Linux-based, and building with Claude every day. I bring the idea a
 - **[GridLock](https://github.com/HighImArtist/GridLock)**: a system optimizer, security hardener and VPN manager in one, being rebuilt from scratch in pure Rust for Linux and Windows, AMD and NVIDIA. It runs with admin rights, so it's built to be safe by design: no kernel drivers, every change can be rolled back, a watchdog undoes anything that stops the system from booting, and if it can't prove something is safe, it won't touch it.
 - **[gtune](https://github.com/HighImArtist/gtune)**: a G HUB-style control panel for Logitech G mice and headsets on Linux.
 
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/HighImArtist/PlayVice"><img src="https://raw.githubusercontent.com/HighImArtist/PlayVice/main/docs/hero.webp" alt="PlayVice"></a><br><b><a href="https://github.com/HighImArtist/PlayVice">PlayVice</a></b></td>
+    <td width="50%" align="center"><a href="https://github.com/HighImArtist/GridLock"><img src="https://raw.githubusercontent.com/HighImArtist/GridLock/main/docs/hero.webp" alt="GridLock"></a><br><b><a href="https://github.com/HighImArtist/GridLock">GridLock</a></b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/HighImArtist/gtune"><img src="https://raw.githubusercontent.com/HighImArtist/gtune/main/docs/hero.webp" alt="GTune"></a><br><b><a href="https://github.com/HighImArtist/gtune">GTune</a></b></td>
+    <td width="50%" align="center"><a href="https://github.com/HighImArtist/disk-cleaner"><img src="https://raw.githubusercontent.com/HighImArtist/disk-cleaner/main/docs/hero.webp" alt="Disk Cleaner"></a><br><b><a href="https://github.com/HighImArtist/disk-cleaner">Disk Cleaner</a></b></td>
+  </tr>
+</table>
+
 ### On the bench
 
 - **Linux performance**: pulling apart Wine, Proton, vkd3d-proton, shader caches and the 7.x kernel to close the frame-time gap with Windows.
