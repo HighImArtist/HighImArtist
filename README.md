@@ -24,7 +24,7 @@ Self-taught, Linux-based, and building with Claude every day. I bring the idea a
 ### Also
 
 - [PlayVice](https://github.com/HighImArtist/PlayVice): one launcher for LarpCity and Leila on Windows and Linux.
-- [Yapfast for Linux](https://github.com/HighImArtist/yapfast-for-linux): a fork of [wiredtenshi's Yapfast](https://github.com/yapfast/yapfast) with more microphone settings.
+- [Yapfast for Windows and Linux](https://github.com/HighImArtist/yapfast-for-windows-and-linux): a changed version of [wiredtenshi's Yapfast](https://github.com/yapfast/yapfast) with more microphone settings and optional low delay voice.
 
 ### On the bench
 
