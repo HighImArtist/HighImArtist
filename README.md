@@ -8,8 +8,10 @@ Self-taught, Linux-based, and building with Claude every day. I bring the idea a
 
 ### What you can use today
 
-- **[GridLock](https://github.com/HighImArtist/GridLock)**: a system optimizer, security hardener and VPN manager in one, being rebuilt from scratch in pure Rust for Linux and Windows, AMD and NVIDIA. It runs with admin rights, so it's built to be safe by design: no kernel drivers, every change can be rolled back, a watchdog undoes anything that stops the system from booting, and if it can't prove something is safe, it won't touch it.
-- **[gtune](https://github.com/HighImArtist/gtune)**: a G HUB-style control panel for Logitech G mice and headsets on Linux.
+- **[GridLock](https://github.com/HighImArtist/GridLock)**: a system optimizer, security hardener and VPN manager in one, in pure Rust, for Linux and Windows, AMD and NVIDIA. It runs with admin rights, so it's built to be safe by design: no kernel drivers, every change can be rolled back, a watchdog undoes anything that stops the system from booting, and if it can't prove something is safe, it won't touch it.
+- **[gtune](https://github.com/HighImArtist/gtune)**: a G HUB alternative for Logitech G mice and headsets on Linux.
+- **[Disk Cleaner](https://github.com/HighImArtist/disk-cleaner)**: shows what fills a drive and only calls a cache safe to delete when it can prove it. Linux, Windows and macOS.
+- **[CoD Cheat Sweep](https://github.com/HighImArtist/cod-cheat-sweep)**: a read-only Windows scanner that helps leagues find cheat hardware and software before a match.
 
 <table>
   <tr>
@@ -23,7 +25,6 @@ Self-taught, Linux-based, and building with Claude every day. I bring the idea a
 
 ### Also
 
-- [PlayVice](https://github.com/HighImArtist/PlayVice): one launcher for LarpCity and Leila on Windows and Linux.
 - [Yapfast for Windows and Linux](https://github.com/HighImArtist/yapfast-for-windows-and-linux): a changed version of [wiredtenshi's Yapfast](https://github.com/yapfast/yapfast) with more microphone settings and optional low delay voice.
 
 ### On the bench
